@@ -23,7 +23,7 @@ Try 01 for a new story, 03 for a story in progress, 07 for discovery or 16 for a
 
 ## Imagine
 
-- [01 · Story Scenario Bank](skills/story-scenario-bank/SKILL.md) — Give children a story opening they can take in different directions.
+- [01 · Story Scenario Bank](skills/story-scenario-bank/SKILL.md) — Create short story starters with a shared task, an everyday purpose and one extraordinary condition.
 - [02 · Story Pack Analyzer](skills/story-pack-analyzer/SKILL.md) — Find the activities, people and consequences in a child’s story.
 - [03 · Hero’s Journey Worksheet](skills/heroes-journey-worksheet/SKILL.md) — Help a child develop a story while keeping the ending theirs.
 
