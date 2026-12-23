@@ -11,7 +11,9 @@ A child tells a story. The adult uses one of these instructions in an AI chat to
 2. Include only the missing details, such as the grade and a de-identified story. Keep the adult in charge of the AI session. Check sources, reading level, space to respond and the child's ownership of decisions.
 3. Give the activity to the child. Bring their words, drawings or decisions back to the same conversation. Skip any work they have already done.
 
-Try 01 for a new story, 03 for a story in progress, 07 for discovery or 16 for an existing app. The numbers help you find a skill. You can use any one on its own.
+Start with **01 · Story Scenario Bank**. Bring the exact starter and the child’s first notes directly to **03 · Hero’s Journey Worksheet**. After the child adds details, continue to **04 · Research Planning & Preview**. Skill 03 includes the story analysis, so 02 is optional.
+
+Try 07 for discovery or 16 for an existing app. The numbers help you find a skill. You can use any one on its own.
 
 **SI** means super intelligence in these materials. Many tools use the term AI. A tool used to write software and an AI model running inside that software play different roles.
 
@@ -25,7 +27,7 @@ Try 01 for a new story, 03 for a story in progress, 07 for discovery or 16 for a
 
 - [01 · Story Scenario Bank](skills/story-scenario-bank/SKILL.md) — Create short story starters with a shared task, an everyday purpose and one extraordinary condition.
 - [02 · Story Pack Analyzer](skills/story-pack-analyzer/SKILL.md) — Find the activities, people and consequences in a child’s story.
-- [03 · Hero’s Journey Worksheet](skills/heroes-journey-worksheet/SKILL.md) — Help a child develop a story while keeping the ending theirs.
+- [03 · Hero’s Journey Worksheet](skills/heroes-journey-worksheet/SKILL.md) — Turn the original starter and the child’s notes into an eight-step Hero’s Journey worksheet.
 
 ## Discover
 

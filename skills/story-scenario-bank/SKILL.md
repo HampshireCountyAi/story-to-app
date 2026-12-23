@@ -64,4 +64,4 @@ Check that each starter has a familiar shared task, an ordinary purpose, one ext
 
 ## Next step for the educator
 
-Let the child tell, draw or write the story. Use 02 with the original telling.
+Let the child tell, draw or write a story. Take the exact starter and the child’s notes directly to 03 · Hero’s Journey Worksheet.
