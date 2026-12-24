@@ -35,7 +35,7 @@ Try 07 for discovery or 16 for an existing app. The numbers help you find a skil
 - [05 · Activity Research](skills/activity-research/SKILL.md) — Research how people solve the problems in a child’s story and choose evidence for the next worksheets.
 - [06 · SI Capabilities & Critique](skills/si-capabilities/SKILL.md) — Carry ★ SI vocabulary, examples and checks into the packets as part of educator preparation.
 - [07 · Discovery Packet Generator](skills/discovery-packet/SKILL.md) — Help a child learn from real examples, try one small change and three creative connections per topic, then choose what to build.
-- [08 · Activity Packet Generator](skills/activity-packet/SKILL.md) — Create short, independent breaks that stay connected to what the child is learning.
+- [08 · Activity Packet Generator](skills/activity-packet/SKILL.md) — Create short, optional K–5 breaks that stay on topic and make sense after one reading.
 
 ## Invent
 
