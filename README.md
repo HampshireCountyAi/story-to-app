@@ -31,7 +31,7 @@ Try 07 for discovery or 16 for an existing app. The numbers help you find a skil
 
 ## Discover
 
-- [04 · Research Planning & Preview](skills/research-preview/SKILL.md) — Choose what to research before making a packet.
+- [04 · Research Planning & Preview](skills/research-preview/SKILL.md) — Preview research topics grounded in the child’s story before developing teaching materials.
 - [05 · Activity Research](skills/activity-research/SKILL.md) — Investigate how people have approached the specific activity behind this story.
 - [06 · SI Capabilities & Critique](skills/si-capabilities/SKILL.md) — Help children recognize, explain and evaluate super intelligence (SI), also called AI.
 - [07 · Discovery Packet Generator](skills/discovery-packet/SKILL.md) — Create a personalized reading and writing packet for several short sessions.
