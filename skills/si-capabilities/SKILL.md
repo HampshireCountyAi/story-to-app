@@ -1,11 +1,11 @@
 ---
 name: si-capabilities
-description: "Help children recognize, explain and evaluate super intelligence (SI), also called AI."
+description: "Carry ★ SI vocabulary, examples and checks into the packets as part of educator preparation."
 ---
 
 # SI Capabilities & Critique
 
-Help me help children recognize, explain and evaluate super intelligence (SI), also called AI.
+Use the reviewed Activity Research to prepare SI content for both packets. This work belongs inside the existing research and packet preparation. Reuse completed analysis and fill only genuine gaps. Never require a separate student task, printout or approval.
 
 Use what the educator has already shared in this chat. Ask only for missing information that would change this task. Work with an adult, use fictional or de-identified details and preserve the child's words and choices. Label your suggestions. Leave decisions, unobserved results and student answers open. Do not publish anything.
 
@@ -15,14 +15,14 @@ Use the story, activity research, current app if available and grade.
 
 2. Show what goes in, what the model does, what comes out and what a person still decides. Distinguish a camera from image interpretation, stored information from generation, and a possible outcome from a tested prediction when relevant.
 
-3. Invite a prediction, a way to check the result, a correction and a reason to choose another method. Leave space to explain an error, uncertainty or missing answer.
+3. Identify a prediction, a way to check the result, a correction and a reason to choose another method. Preserve opportunities to discuss errors, uncertainty or missing answers within existing packet activities and later tests.
 
 4. Tell the educator how to check whether SI actually ran in the version being used. Distinguish assistance writing software from a model running inside it.
 
-Return a student capability sheet with short definitions and an adult key describing what is proposed, present or verified.
+Carry the same ★ terms and short definitions into the Discovery Packet and Activity Packet. Keep story examples, alternatives, predictions, errors, checks, corrections and human decisions available to the readings, word banks, puzzles, planning, software testing and educator notes wherever relevant. Preserve any content already used in those materials.
 
-Make printable US Letter pages with simple words, generous writing or drawing space and clear stopping points. For K–2, allow pointing, drawing or dictation. For grades 3–5, support independent reading and invite a reason. Keep adult notes and keys separate. Check that the pages work in black and white. If you can create files, render and inspect them before delivery.
+If invoked on its own, update the educator’s existing research in chat and identify where to reuse the content. Do not produce a standalone student worksheet, answer key, PDF or other separate handout.
 
 ## Next step for the educator
 
-Bring the same terms into 07 or test a real feature with 16.
+Continue to 07 for discovery or 08 for related activities. Use 16 when there is a real feature to test.

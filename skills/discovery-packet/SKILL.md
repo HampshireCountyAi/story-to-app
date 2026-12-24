@@ -15,7 +15,7 @@ Use reviewed research, the child’s story, vocabulary, reading level and any ex
 
 2. For each activity make a short unit. Page 1 connects the story to how people approached that activity earlier. Use sourced examples and First, Then and Later sentence starters. Explain what changed without inventing a historical connection.
 
-3. Page 2 compares a modern approach and a familiar alternative. Include a fill-in-the-blank reading check, a Today prompt and a question returning to the child's own story. Repeat short definitions on the page where needed. Use ★ for SI terms.
+3. Page 2 compares a modern approach and a familiar alternative. Include a fill-in-the-blank reading check, a Today prompt and a question returning to the child's own story. Repeat short definitions on the page where needed. Keep the approved ★ SI terms and short definitions from the research. Carry forward their examples, comparisons, possible mistakes, checks and corrections within the existing readings, matching, planning, testing and educator notes as relevant. Keep the same vocabulary available for the Activity Packet. Do not request or create a separate SI worksheet.
 
 4. Page 3 invites one small improvement. Ask what already works, what the child learned, what to keep and what a change would make possible.
 

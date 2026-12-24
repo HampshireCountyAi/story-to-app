@@ -13,7 +13,7 @@ Use the same reviewed research and vocabulary used for discovery, interests, rea
 
 1. Offer a mix of five- to fifteen-minute activities. Include a low-reading choice, such as coloring a meaningful diagram, sorting pictures or sequencing cards. Add matching, a word search, a crossword or a simple experiment when it fits.
 
-2. Use only concepts supported by the supplied material. Make each activity stand alone with materials, a short example of the task format and room to work. Avoid extended writing.
+2. Use only concepts supported by the supplied material. Make each activity stand alone with materials, a short example of the task format and room to work. Avoid extended writing. Preserve the same ★ SI terms and short definitions used in the research and Discovery Packet. Keep related examples, comparisons, errors, checks and corrections in the activities and answer keys where they already belong. Retain ★ in word banks and term lists, outside the letter cells of puzzles. Do not request or create a separate SI worksheet.
 
 3. Create original art or printable outlines. Solve each closed task yourself. Verify every puzzle word, crossing, clue, cut line and answer key. Replace a puzzle you cannot verify.
 
