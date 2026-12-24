@@ -35,7 +35,7 @@ Apply HCAI’s “starving crowd” lens. Look for evidence of desire, recurring
 
 ### 4. Evolution of the activity
 
-Build a short, sourced “Pass the Idea” sequence children can retell. For each dated example identify the person or organization, useful part kept, addition or change, and what someone could then do. Seek a documented instance of one method being improved. Show direct influence only when a source supports it. Label parallel examples, comparisons and research prototypes honestly. If the evidence supports comparison only, use a side-by-side explanation. Keep invention, announcement, publication and access dates separate.
+Build a short, sourced account of how an idea grew, ready for the child to retell in the reading. Skip introductory exercises. For each dated example identify the person or organization, useful part kept, addition or change, and what someone could then do. Seek a documented instance of one method being improved. Show direct influence only when a source supports it. Label parallel examples, comparisons and research prototypes honestly. If the evidence supports comparison only, use a side-by-side explanation. Keep invention, announcement, publication and access dates separate.
 
 ### 5. Competitive analysis
 

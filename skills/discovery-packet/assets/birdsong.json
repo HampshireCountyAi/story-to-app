@@ -1,0 +1,110 @@
+{
+  "title": "The pocket that kept a song",
+  "owner": "Mika’s",
+  "name": "Mika",
+  "version": "Fictional example  •  Grades 3–5",
+  "story": "A bird sings three notes by the bus stop. Mika tucks the song into a pocket for a friend. At lunch, two songs tumble out. One belongs to the bird. The other is the squeaky bus door!",
+  "question": "How could someone save a bird’s song and tell which sound they caught?",
+  "guide": "This is a fictional story for practice. Keep the bus door and the two sounds. Ask what Mika wants to keep about the mix-up. Finding out what made the sound is one way to read the story. No feature has been chosen.",
+  "safety": "Use pretend sounds. Avoid recording people or sharing a location. The pocket and its behavior are imaginary. No child trial or app result is documented.",
+  "checked": "December 23, 2026",
+  "units": [
+    {
+      "id": "M1",
+      "short": "Which sound did I save?",
+      "words": {
+        "Recording": "a sound saved to play again",
+        "Portable": "easy to carry",
+        "Compare": "look or listen for differences",
+        "Pattern": "a shape or sound that repeats",
+        "Spectrogram": "a picture of sound over time",
+        "★ Machine learning": "learning patterns from examples"
+      },
+      "anchor": "two sounds come out of one pocket. How could someone listen again after a bird flies away?",
+      "then_title": "How a bird song could travel",
+      "activity": "saving sounds outdoors",
+      "history": [
+        [
+          "1929",
+          "A bird can fly off before a friend hears it. In an Ithaca park, Arthur Allen and Peter Paul Kellogg made a **recording** of wild birds. The sound could play again. [R1]"
+        ],
+        [
+          "the 1930s",
+          "Cornell teams kept recording birds. They took their tools on long trips to reach more birds. The heavy gear rode in a truck or even a wagon. [R1]"
+        ],
+        [
+          "1951",
+          "Kellogg helped design a **portable** tape recorder. People could still save a song. With less to carry, a person could follow a bird farther from the truck. [R2]"
+        ]
+      ],
+      "retell": [
+        "First, the park recording let people…",
+        "Then, taking the tools on trips helped teams…",
+        "Later, a portable recorder made it easier to…"
+      ],
+      "now_title": "A picture you can listen to",
+      "modern": [
+        "**Listen again.** You can play two recordings and **compare** them by ear. Do both songs have the same three quick notes? [R3]",
+        "**Look at a song.** Merlin Sound ID shows a **spectrogram**. You might see a **pattern** of three marks again and again. You can count the marks even when the notes go by too fast to count. [R3]",
+        "**Ask for a clue.** With **★ machine learning**, Merlin learned from examples. It looks for shapes in a sound picture and suggests a bird. It can be wrong. Listen to a known song and check. [R3] [R4]"
+      ],
+      "today": "Today, people can still save a song and now they can…",
+      "back": "Playing the sounds again could help Mika…",
+      "fit": "Even with a bird name, Mika still needs to find out…",
+      "add_title": "Keep a song. Add a little.",
+      "keep": "Mika’s pocket already saves sounds for later.",
+      "already": "First, my pocket already…",
+      "order": [
+        "Pattern",
+        "Recording",
+        "★ Machine learning",
+        "Compare",
+        "Portable",
+        "Spectrogram"
+      ],
+      "moments": [
+        "Hearing three notes",
+        "Saving a sound",
+        "Opening the pocket",
+        "Playing two songs",
+        "Picking a song for a friend"
+      ],
+      "focus": "Follow the move from recording in one park to carrying equipment farther. Compare replay with identifying the source. Listening and recording can happen without SI. Merlin’s suggested name requires a check.",
+      "shared": [
+        "Recording",
+        "Compare",
+        "★ Machine learning"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "group": "Taking a song home",
+      "id": "R1",
+      "title": "Cornell Lab • Macaulay Library. Early milestones (1920–1950). Undated history.",
+      "url": "https://www.macaulaylibrary.org/about/history/early-milestones/",
+      "note": "The park recording in 1929 and the weight of expedition equipment in the 1930s. These are examples from Cornell’s history. No claim of worldwide priority is needed."
+    },
+    {
+      "group": "Taking a song home",
+      "id": "R2",
+      "title": "Cornell Lab • Macaulay Library. Magnetic tape (1950–1970). Undated history.",
+      "url": "https://www.macaulaylibrary.org/about/history/magnetic-tape-milestones/",
+      "note": "Kellogg helped design the lighter recorder. The year 1951 refers to commercial production. Portability describes an improvement over the earlier field equipment."
+    },
+    {
+      "group": "Checking a possible bird name",
+      "id": "R3",
+      "title": "Cornell Lab • Merlin Help Center. Sound ID. Updated March 23, 2026.",
+      "url": "https://support.ebird.org/en/support/solutions/articles/48001185783-sound-id",
+      "note": "The help page describes replay, comparison, sound pictures and the model’s task. The three notes are from the fictional story. No species is identified here."
+    },
+    {
+      "group": "Checking a possible bird name",
+      "id": "R4",
+      "title": "Cornell Lab • eBird. Merlin Sound ID Best Practices. Updated August 25, 2026.",
+      "url": "https://support.ebird.org/en/support/solutions/articles/48001214056-merlin-sound-id-best-practices",
+      "note": "The provider recommends an independent check. The reading uses a possible mistake to teach the need for a check. It makes no claim about the app’s error rate."
+    }
+  ]
+}
