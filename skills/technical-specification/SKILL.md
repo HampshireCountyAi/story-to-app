@@ -46,8 +46,8 @@ Lead with a short child-friendly read-back. Then give self-contained builder ins
 
 Reserve new aesthetics, game rules and SI for child-led review. A child may keep the original. In a later approved revision, specify only the changes requested. For an approved live SI job, define minimal input, context, return format, validation, human review, privacy, failure response and playable offline fallback. Never infer a request for conversation. Keep unapproved ideas out of builder instructions. Retest the child’s requested outcome and preserved behaviors.
 
-For handoff include only approved instructions and necessary assets. Use the Claude prototype path (15) or another supported environment (14) when requested.
+Hand off only the approved specification and necessary assets. When asked to build, use 14 · Prototype Builder directly in the current capable chat, including Claude. Use 15 · Claude Prototype Implementation only when the facilitator chooses the AI Challenge Helper. An existing working prototype can go straight to 16 · Software Testing Worksheet Generator.
 
 ## Next step for the educator
 
-Use 15 · Claude Prototype Implementation with the AI Challenge Helper in Claude, or 14 · Prototype Builder in another supported environment. Once the app works, continue to 16 · Software Testing Worksheet Generator.
+Use 14 · Prototype Builder to build directly in the current chat. Choose 15 only for the optional AI Challenge Helper. Take a working app to 16.

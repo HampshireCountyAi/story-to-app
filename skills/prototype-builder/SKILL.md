@@ -1,26 +1,35 @@
 ---
 name: prototype-builder
-description: "Build a working first version from an approved specification."
+description: "Use for HCAI Story-to-App Skill 14 when a facilitator wants to build the approved Skill 13 specification directly, turn a child’s illustrated story and activities into one playable offline HTML prototype, or check a first build before software testing. Works in any capable chat, including Claude."
 ---
 
 # Prototype Builder
 
-Help me build a working first version from an approved specification.
+Build the approved Technical Specification Writer (13) output directly in the current chat. Let the child read the story, play every approved scene and show someone what the author meant. Deliver a working private prototype for first review. Keep the child's decisions open until the child plays.
 
-Use what the educator has already shared in this chat. Ask only for missing information that would change this task. Work with an adult, use fictional or de-identified details and preserve the child's words and choices. Label your suggestions. Leave decisions, unobserved results and student answers open. Do not publish anything.
+## Start with the approved build
 
-Use the specification, target environment, approved assets and any current app.
+1. Use the latest approved specification, necessary artwork and corrections already here. A request such as “Build it” is enough when the specification is in the conversation. Do not repeat the interview, create a project record, send the facilitator to another platform or ask for the AI Challenge Helper. Use 15 only if the facilitator asks for the Helper.
+2. If the specification is missing, recover the agreed scenes from the chat. Ask only for a missing decision that changes what the child will see or do. Keep implementation defaults small, reversible and separate from the child's choices. Keep the original file when revising. If a working version was supplied for testing, use that version with 16 and skip rebuilding.
+3. Privately check the specification against every supplied story, passage, scene and promised consequence. Follow the latest author corrections. Keep unusual details, the child's voice, shared authorship and unfinished endings. Omit private details, the facilitator’s SI notes and adult ideas awaiting a decision.
 
-1. If the target is Claude, use the supplied HCAI AI Challenge Helper through the Claude Prototype Implementation skill. If its HTML is missing, ask for the file. Preserve the existing builder workflow.
+## Build one playable book or anthology
 
-2. In another supported environment, check what can run, save and call a model. Keep an existing build as a baseline. Implement the smallest complete path from a user action to its visible result and back. Expand only within the approved scope.
+- Deliver one editable HTML file containing the story, CSS, JavaScript, pictures and any necessary assets. Put all the approved books in one app. Give each book **Read My Story** and **Explore My Discoveries**. Link the relevant pages to each scene, return to the same passage and let a child jump straight to any scene. Preserve approved labels and order.
+- Implement every specified scene. Give the player the action from the story and make its consequence visible. Keep a single source of truth for shared choices. When the player changes viewpoints, show the same event from the other person's position. Start a direct jump with clearly labeled sample data if history is missing. Never let sample play overwrite the child’s progress.
+- Provide brief, interruptible **Show Me** demonstrations and replay on temporary copies. Restore the child's view and choices on return. Preserve bookmarks and the promised progress on the same device where possible. If saving is unavailable, keep play working and say what lasts. Confirm before clearing progress.
+- Draw simple, editable, child-level pictures. Use the specified handheld playfield, normally 240 × 160. Check the picture at its original size. Enlarge evenly, keep text readable and show differences with more than color. Keep the story, drawing, controls and game rules easy to change independently.
+- Make every action possible with just a mouse, just a keyboard or just one-finger taps. Provide visible controls, short cues, clear focus, a way back and a way to recover. Keep the actions mappable to handheld buttons. Support narrow screens, larger text and reduced motion. Never require sound, precise dragging or typing for the first build.
+- Keep the initial experience fully offline. Use ordinary code for story rules and responses. Exclude live and simulated SI, hidden model downloads, network resources, accounts, tracking, keys and requests for personal information. Introduce game rules, scores, timers, new aesthetics and SI only when the child has requested them and the facilitator has approved the relevant revision. Leave scripted moments alone when they match the author's intent.
 
-3. Keep student-authored content intact. Make controls readable and easy to reach. Isolate temporary previews from saved progress. Use empty, invalid and unavailable states. Never embed private credentials.
+## Check the file a child will use
 
-4. Exercise the primary path, a failed action, recovery and an unchanged feature. Label any fallback accurately. If execution is unavailable, return source with checks still to run. Keep the build private for adult review.
+Open the delivered file with networking disabled. Check each reading link, direct entry, action, visible result and way back. Try the unusual or unavailable action in each scene, then recover. Follow a choice into the next scene and compare both viewpoints when present. Interrupt a demo, replay, leave, reopen and check what stayed the same. Test with and without saved progress. Check each input method independently, narrow and wide layouts, and the art at handheld size. Use the acceptance checks in 13. Fix and repeat failed checks.
 
-Return the runnable prototype or editable source, a brief test summary and a list of unfinished items.
+Return the HTML and, where supported, a private playable preview. Report the version, how to open it, what you actually tried and anything unverified. Distinguish a browser preview from a physical device test. If the chat can produce HTML but cannot run it, still deliver the complete file or source and identify the remaining checks. Do not publish.
+
+Use the exact working file with 16 · Software Testing Worksheet Generator. Keep its screen names, button labels, routes, saved behavior and known limitations available. Let the child try the app before suggesting improvements. Keep optional game design and SI discussions for later review.
 
 ## Next step for the educator
 
-Prepare a review with 16.
+Use the working file with 16 · Software Testing Worksheet Generator.

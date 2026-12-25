@@ -1,28 +1,27 @@
 ---
 name: claude-prototype
-description: "Run the HCAI AI Challenge Helper in Claude and use it to build my prototype."
+description: "Use HCAI Story-to-App Skill 15 only when the facilitator chooses the original AI Challenge Helper, also called Young Innovator’s App Lab, for guided exploration or a Claude prototype. Includes the original HTML. Use 14 for a direct build from an approved specification in any capable chat."
 ---
 
 # Claude Prototype Implementation
 
-Help me run the HCAI AI Challenge Helper in Claude and use it to build my prototype.
+Use the original **AI Challenge Helper** when the facilitator wants its guided workflow. A ready Skill 13 specification can go directly to 14 in Claude or another capable chat. An existing playable app can go straight to testing with 16. Keep work in the current conversation whenever possible.
 
-Use what the educator has already shared in this chat. Ask only for missing information that would change this task. Work with an adult, use fictional or de-identified details and preserve the child's words and choices. Label your suggestions. Leave decisions, unobserved results and student answers open. Do not publish anything.
+## Open the supplied Helper
 
-Use the original Young Innovator’s App Lab HTML and the child’s idea or specification.
+1. Use the bundled [AI-Challenge-Helper.html](assets/AI-Challenge-Helper.html) or the facilitator's original copy. When only these instructions are available, retrieve the [original HTML from GitHub](https://raw.githubusercontent.com/HampshireCountyAi/story-to-app/main/AI-Challenge-Helper.html). Ask for an attachment only if neither copy is accessible. Verify the complete HTML, the **Young Innovator’s App Lab** title and **Start New Idea**. Keep the original intact. Do not reconstruct the app from the title or substitute a student prototype.
+2. Open the file as an interactive artifact in a supported Claude session. If the current chat cannot do that, supply the original file and the short request “Open the attached Young Innovator’s App Lab HTML as a working artifact. Keep its interface, workflow and model connections intact.” Transfer only what the facilitator chooses to use.
+3. Check the interface, then try a harmless fictional observation with **Prepare AI Framework** in a separate test session. Confirm an actual response before relying on the model. A visible interface alone proves only that it opened. The **Use Default Framework** fallback supplies saved content and does not verify a live response. If the session lacks the necessary capability, identify where it stopped. Do not invent a response. Offer the direct build in 14 if the approved specification is ready.
 
-1. Fetch the original HCAI AI Challenge Helper HTML from https://raw.githubusercontent.com/HampshireCountyAi/story-to-app/main/AI-Challenge-Helper.html. If you cannot retrieve the full HTML, ask me to attach the downloaded file. Confirm the title is Young Innovator’s App Lab and the Start New Idea control is present. Stop if it is a repository page, a finished student app or an incomplete export.
+## Use the optional guided route
 
-2. Load the supplied HTML as an interactive artifact using the available Claude environment. Preserve the original interface, sequence and model connections. Do not recreate the Helper from a description. If the host requires an adaptation, explain the smallest change and keep the original intact.
+- Work with the facilitator. Use fictional or de-identified details. Start one idea under **Start New Idea** and **Something You've Noticed**. Preserve the child’s story and purpose. Bring in the approved specification if available. Keep one anthology together. Skip questions that are already settled when the interface permits.
+- Use **Prepare AI Framework**, review the proposed questions and use **Mentor** only for unresolved choices. Check **Tech Spec** against the author's actual words, agreed actions, consequences and illustrations. Keep the original requirements if the Helper proposes conflicting features. Pause for a genuine creative decision. Never attribute an automated suggestion to the child.
+- Choose **Build the App** when ready. Save the generated prototype separately using **Download** or **Copy app**. Keep the original Helper available. External storage is optional. Never put credentials or student information in the export.
+- Apply the same first-build checks as 14. Open the exported app on its own, offline, and check the story, every scene, inputs, replay, progress and return paths. Keep the child’s first experience free of model calls and simulated SI. The Helper may use SI during construction. If the export still relies on the host, repair the dependency within scope or report the limitation. Retain any later approved SI revision separately.
 
-3. Open the Helper and check that a harmless fictional input advances its workflow. If the necessary live capability is unavailable, identify the missing capability and stop at that step. Do not simulate a successful response.
-
-4. Help me turn the child’s approved idea into a short entry for Start New Idea → Something You’ve Noticed. Use Prepare AI Framework and review the suggested questions together. Keep the author’s words and pause for choices. Use Mentor for exploration and Tech Spec to refine the agreed behavior. When ready, use Build the App. Keep the resulting app separate from the original Helper using Download or Copy app. Saving to Drive is optional.
-
-5. Test one approved interaction end to end with the educator. Verify model responses separately from ordinary controls. State which tests ran inside Claude and which still need checking in a downloaded or shared version. Keep student testing supervised.
-
-Return the working Helper in an interactive artifact, then the prototype built through it, plus a short list of tested and unavailable functions.
+Return the working prototype when available and state what ran in Claude, what ran independently and what remains untested. If only the Helper opened, say so. Keep both files private. Use the actual child-facing build with 16 · Software Testing Worksheet Generator.
 
 ## Next step for the educator
 
-Use 16 with the resulting app.
+Use 16 with the exported app. For a direct build from a specification, use 14.
