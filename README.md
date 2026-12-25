@@ -39,7 +39,7 @@ Try 07 for discovery or 16 for an existing app. The numbers help you find a skil
 
 ## Invent
 
-- [09 · Story-to-App Translation](skills/story-to-app/SKILL.md) — Find possible real-world uses or playable experiences in the story.
+- [09 · Story-to-App Translation](skills/story-to-app/SKILL.md) — Turn each child’s story into an illustrated book with simple, playable scenes in one interactive anthology.
 - [10 · Incremental Innovation Worksheet](skills/incremental-innovation/SKILL.md) — Practice improving something by changing one part.
 - [11 · Creative Connections Worksheet](skills/creative-connections/SKILL.md) — Help a child combine two ideas and explain how the result would work.
 - [12 · Team Innovation & Feature Selection](skills/team-innovation/SKILL.md) — Help an individual or team choose what to build while preserving authorship.
