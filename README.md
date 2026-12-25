@@ -46,7 +46,7 @@ Try 07 for discovery or 16 for an existing app. The numbers help you find a skil
 
 ## Build
 
-- [13 · Technical Specification Writer](skills/technical-specification/SKILL.md) — Translate a child’s decisions into clear, testable instructions for a builder.
+- [13 · Technical Specification Writer](skills/technical-specification/SKILL.md) — Turn the child’s story and playable scenes into a testable plan for an offline prototype with simple illustrations and controls that work across devices.
 - [14 · Prototype Builder](skills/prototype-builder/SKILL.md) — Build a working first version from an approved specification.
 - [15 · Claude Prototype Implementation](skills/claude-prototype/SKILL.md) — Run the HCAI AI Challenge Helper in Claude and use it to build my prototype.
 
