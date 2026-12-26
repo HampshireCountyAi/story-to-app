@@ -1,15 +1,15 @@
 ---
 name: prototype-builder
-description: "Use for HCAI Story-to-App Skill 14 when a facilitator wants to build the approved Skill 13 specification directly, turn a child’s illustrated story and activities into one playable offline HTML prototype, or check a first build before software testing. Works in any capable chat, including Claude."
+description: "HCAI Story-to-App Skill 14 · Prototype Builder is the recommended way to build from an approved Skill 13 specification. Use it to turn a child’s illustrated story and activities into one playable offline HTML prototype or check a first build before testing with Skill 16. Works in any capable chat, including Claude."
 ---
 
 # Prototype Builder
 
-Build the approved Technical Specification Writer (13) output directly in the current chat. Let the child read the story, play every approved scene and show someone what the author meant. Deliver a working private prototype for first review. Keep the child's decisions open until the child plays.
+This is the recommended build path. Build the approved Skill 13 specification directly in the current chat, then take the working app to Skill 16 for testing. Let the child read the story, play every approved scene and show someone what the author meant. Deliver a working private prototype for first review. Keep the child's decisions open until the child plays.
 
 ## Start with the approved build
 
-1. Use the latest approved specification, necessary artwork and corrections already here. A request such as “Build it” is enough when the specification is in the conversation. Do not repeat the interview, create a project record, send the facilitator to another platform or ask for the AI Challenge Helper. Use 15 only if the facilitator asks for the Helper.
+1. Use the latest approved specification, necessary artwork and corrections already here. A request such as “Build it” is enough when the specification is in the conversation. Do not repeat the interview, create a project record, send the facilitator to another platform or ask for the AI Challenge Helper. Use the optional Skill 15 beta only if the facilitator explicitly asks for the Helper.
 2. If the specification is missing, recover the agreed scenes from the chat. Ask only for a missing decision that changes what the child will see or do. Keep implementation defaults small, reversible and separate from the child's choices. Keep the original file when revising. If a working version was supplied for testing, use that version with 16 and skip rebuilding.
 3. Privately check the specification against every supplied story, passage, scene and promised consequence. Follow the latest author corrections. Keep unusual details, the child's voice, shared authorship and unfinished endings. Omit private details, the facilitator’s SI notes and adult ideas awaiting a decision.
 

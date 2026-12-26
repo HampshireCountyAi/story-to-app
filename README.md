@@ -17,13 +17,21 @@ Try 07 for discovery or 16 for an existing app. The numbers help you find a skil
 
 **SI** means super intelligence in these materials. Many tools use the term AI. A tool used to write software and an AI model running inside that software play different roles.
 
-## Build a prototype
+## Recommended build path · 13 → 14 → 16
 
-Give **14 · Prototype Builder** the approved **13 · Technical Specification Writer** output in the same capable chat, including Claude. Open the resulting HTML and use the working file with **16 · Software Testing Worksheet Generator**. Skip the build if you already have the app.
+1. Approve the plan from [13 · Technical Specification Writer](skills/technical-specification/SKILL.md).
+2. Use **[14 · Prototype Builder](skills/prototype-builder/SKILL.md)** in the same chat to turn that plan into a playable offline HTML app. You can skip Skill 15.
+3. Open the app and use the working file with [16 · Software Testing Worksheet Generator](skills/software-testing/SKILL.md). If you already have a working app, start here.
 
-## Optional AI Challenge Helper • Young Innovator’s App Lab
+## 15 · AI Challenge Helper (optional beta)
 
-For a guided build in Claude, use **15 · Claude Prototype Implementation**. The [original HTML](AI-Challenge-Helper.html) is also bundled in [the Skill 15 assets folder](skills/claude-prototype/assets/AI-Challenge-Helper.html). Attach it in Claude. Model access depends on the environment.
+[Young Innovator’s App Lab](skills/claude-prototype/SKILL.md) guides you through an idea, a technical specification and a prototype. Choose it if you want a guided conversation.
+
+- **Claude — working and tested.** Attach the [original HTML](AI-Challenge-Helper.html) in a Claude session that supports SI-powered artifacts. The same file is [bundled with Skill 15](skills/claude-prototype/assets/AI-Challenge-Helper.html).
+- **ChatGPT — experimental.** The interface can open, but embedded SI replies are unreliable. The Helper may stall while creating the development framework.
+- **Other platforms — untested.**
+
+If the Helper stalls, skip troubleshooting and [build directly with Skill 14](https://hampshirecountyai.github.io/story-to-app/#14) using your approved specification.
 
 [Direct HTML source for AI tools](https://raw.githubusercontent.com/HampshireCountyAi/story-to-app/main/AI-Challenge-Helper.html)
 
@@ -51,8 +59,8 @@ For a guided build in Claude, use **15 · Claude Prototype Implementation**. The
 ## Build
 
 - [13 · Technical Specification Writer](skills/technical-specification/SKILL.md) — Turn the child’s story and playable scenes into a testable plan for an offline prototype with simple illustrations and controls that work across devices.
-- [14 · Prototype Builder](skills/prototype-builder/SKILL.md) — Build one playable offline HTML prototype directly from the approved specification in your current chat.
-- [15 · Claude Prototype Implementation](skills/claude-prototype/SKILL.md) — Choose the optional AI Challenge Helper in Claude for a guided build.
+- **[14 · Prototype Builder](skills/prototype-builder/SKILL.md) (recommended)** — Build a playable offline HTML prototype directly from the approved specification in your current chat.
+- [15 · AI Challenge Helper](skills/claude-prototype/SKILL.md) (optional beta) — Try a guided build in Claude. ChatGPT support is experimental.
 
 ## Test & Improve
 

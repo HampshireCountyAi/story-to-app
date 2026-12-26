@@ -1,17 +1,25 @@
 ---
 name: claude-prototype
-description: "Use HCAI Story-to-App Skill 15 only when the facilitator chooses the original AI Challenge Helper, also called Young Innovator’s App Lab, for guided exploration or a Claude prototype. Includes the original HTML. Use 14 for a direct build from an approved specification in any capable chat."
+description: "HCAI Story-to-App Skill 15 · AI Challenge Helper (optional beta). Use only when a facilitator explicitly requests the Helper or Young Innovator’s App Lab. Tested in Claude. Embedded ChatGPT replies are experimental. Recommend Skill 14 · Prototype Builder for direct builds from Skill 13."
 ---
 
-# Claude Prototype Implementation
+# AI Challenge Helper · Optional beta
 
-Use the original **AI Challenge Helper** when the facilitator wants its guided workflow. A ready Skill 13 specification can go directly to 14 in Claude or another capable chat. An existing playable app can go straight to testing with 16. Keep work in the current conversation whenever possible.
+Skill 15 is an optional beta. For the recommended build, give **14 · Prototype Builder** the approved **13 · Technical Specification Writer** output in the current chat. Take the working app to **16 · Software Testing Worksheet Generator**. If the app already works, go straight to 16. Skip Skill 15 unless the facilitator explicitly asks for the Helper.
 
-## Open the supplied Helper
+The original **Young Innovator’s App Lab** offers a guided conversation about an idea, its technical specification and a prototype. Explain the relevant platform status before starting.
+
+- **Claude — working and tested.** Use the original HTML in a Claude session that supports SI-powered artifacts.
+- **ChatGPT — experimental.** The interface can open, but embedded SI replies are unreliable. It can stall at “Creating your development framework.” Recommend Skill 14 and stop there unless the facilitator explicitly chooses to experiment.
+- **Other platforms — untested.** Recommend Skill 14 wherever the chat can build HTML.
+
+If live replies are unavailable, say so once and offer Skill 14 using the work already completed. Never require troubleshooting, API keys, installations or relaying messages between the app and the chat. Preserve the original HTML, examples, wording, prompts and workflow. Never substitute a local model, simulated SI or a redesigned interface without explicit permission.
+
+## Open the original Helper in Claude
 
 1. Use the bundled [AI-Challenge-Helper.html](assets/AI-Challenge-Helper.html) or the facilitator's original copy. When only these instructions are available, retrieve the [original HTML from GitHub](https://raw.githubusercontent.com/HampshireCountyAi/story-to-app/main/AI-Challenge-Helper.html). Ask for an attachment only if neither copy is accessible. Verify the complete HTML, the **Young Innovator’s App Lab** title and **Start New Idea**. Keep the original intact. Do not reconstruct the app from the title or substitute a student prototype.
-2. Open the file as an interactive artifact in a supported Claude session. If the current chat cannot do that, supply the original file and the short request “Open the attached Young Innovator’s App Lab HTML as a working artifact. Keep its interface, workflow and model connections intact.” Transfer only what the facilitator chooses to use.
-3. Check the interface, then try a harmless fictional observation with **Prepare AI Framework** in a separate test session. Confirm an actual response before relying on the model. A visible interface alone proves only that it opened. The **Use Default Framework** fallback supplies saved content and does not verify a live response. If the session lacks the necessary capability, identify where it stopped. Do not invent a response. Offer the direct build in 14 if the approved specification is ready.
+2. Open the file as an interactive artifact in a supported Claude session. If the facilitator wants the file for Claude, supply the original unchanged. Transfer only the material they choose.
+3. Check for a live reply when the facilitator uses **Prepare AI Framework**. A visible interface or **Use Default Framework** alone cannot confirm live SI. If the response stalls, stop and offer 14. Do not invent a response.
 
 ## Use the optional guided route
 
@@ -24,4 +32,4 @@ Return the working prototype when available and state what ran in Claude, what r
 
 ## Next step for the educator
 
-Use 16 with the exported app. For a direct build from a specification, use 14.
+Use 16 with the exported app. If you have an approved specification and need a prototype, use 14.
