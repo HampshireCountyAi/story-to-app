@@ -1,6 +1,6 @@
 ---
 name: story-to-app
-description: "Use for HCAI K–5 Story-to-App Translation (Skill 09). Plan an illustrated anthology with simple, handheld-friendly story activities for the first prototype. Use when translating K–5 stories and discoveries into player actions and consequences, with potential ★ SI uses kept in separate facilitator notes for a later child-led review."
+description: "Use for HCAI K–5 Story-to-App Translation (Skill 09). Plan an illustrated anthology with simple, handheld-friendly story activities for the first prototype. Use when turning a child’s story and discoveries into purposeful play or reviewing scenes for purpose, interaction and conversation, with potential ★ SI uses kept in separate facilitator notes for a later child-led review."
 ---
 
 # Story-to-App Translation
@@ -33,15 +33,31 @@ Keep the author’s actual language, sequence, humor and ending. Suggest illustr
 
 Choose as many distinct moments as the story warrants. Keep related discoveries together in the same book. Use the child’s own discoveries where they fit. A term in a word bank alone never authorizes a new feature. A single topic can inform multiple scenes and a scene can come entirely from the story. Avoid a fixed scene count, a quiz for every topic or copying the worksheets onto a screen.
 
-For each scene, design the following in plain language.
+Start with the story moment, the role the player takes and what matters to that character. Work backward from a short mission a facilitator could give a child during a playtest. Use one plain sentence the child can understand after one reading. Let the player decide how to try it. Keep any surprise intact. The mission itself is the purpose.
 
-1. **Find the moment.** Open on a short passage, image or clearly labeled paraphrase of the actual event. Bring a child’s distinctive detail onto the screen. Name the role the player takes.
-2. **Let the player act.** Give a specific first move using familiar actions such as tapping, drawing, moving, listening, matching or choosing. Say what visibly happens in response, when the moment is complete and what matters in the next scene. Let the player enact the author’s consequence, including a bad outcome, a joke or a broken promise. Avoid turning every difficulty into a rescue mission.
-3. **Offer another view where it matters.** Let a player inhabit the person affected by the previous action. Preserve the same objects, results and circumstances when switching roles. Change what the second person can see or do. Ask what looks different. A simple reveal may need no replay.
-4. **Protect the original.** Preserve the child’s version on the first path. Only include an alternative the author has proposed or requested. Label a changed outcome “What if?” and make it reversible. Never write a replay back into the author’s story. Separate new rules, invented quantities, dialogue and proposed mechanics from facts the author supplied. Keep fictional outcomes separate from real decisions about food, safety, money or contact with others.
-5. **Open a conversation.** Offer a short optional question an adult could ask the author while looking at the result. Name the concrete object, action or character. Invite the child to explain, correct, disagree, laugh or show what they imagined. Avoid vague pronouns, a predetermined answer, compulsory typing and a lesson the child must repeat. Offer these prompts separately after play. Never use a story question to suggest a technology or a feature.
+For every scene, return five short elements in the chat.
 
-Make the first move clear after one reading. Let a facilitator read aloud. Include “Show me”, stop and replay. When a scene depends on a prior choice, carry it forward. For a direct jump, supply a simple starting state without overwriting the player's progress.
+1. **Purpose.** Give the child the mission in the character’s world. Use the character’s wish, predicament, curiosity or joke. Finding out what happens can be enough. Leave out button names, menus, instructions for operating the app and adult learning objectives.
+2. **Action.** Describe what the player can try. Include a concrete first move and room to make a choice, investigate, experiment or take a viewpoint when the story allows. Remove steps that have no bearing on the experience.
+3. **Consequence.** Show the specific result of the player’s action, how the player knows the moment is complete and what carries forward. Reproduce the author’s cause and effect, even a mishap or broken promise. A player may bring about an already written event without changing the ending.
+4. **Discovery.** Identify something the player might notice, wonder about, compare or find funny in that result. Keep it a possibility for the facilitator. Never announce what the child learned, tell the player what to conclude or require a correct answer.
+5. **Conversation.** Offer one optional question an adult can ask the author after play while looking at the result. Name a concrete object, action or character. Invite the child to explain a choice, correct the portrayal, laugh or show what they imagined. Avoid vague pronouns, leading questions, compulsory responses or suggestions for features or technology.
+
+### Preserve the story while making it playable
+
+- Offer a second viewpoint where it matters. Let the player inhabit the person affected. Preserve the same objects, results and circumstances. Change only what the other person can see or do. A simple reveal may need no second viewpoint.
+- Preserve the child’s original sequence and ending on the first path. Distinguish player choices and proposed mechanics from author-supplied material. Only use an alternate story outcome the author has proposed or requested. Label it “What if?” and make it reversible. Never write a replay into the story. Keep fictional outcomes separate from real decisions about food, safety, money or contact with others.
+- Make the first move clear after one reading. Let a facilitator read aloud. Include “Show Me”, stop and replay. Carry relevant choices between scenes. For a direct jump, supply a clearly labeled example that leaves the player’s progress alone.
+
+### Check each scene before returning it
+
+Run all three tests privately. Revise a failing scene and test it again before including it.
+
+- **Purpose test.** Can a child hear the one-sentence mission once and say what they are trying to do without naming any controls?
+- **Interaction test.** What does the player actually bring about, uncover or experience through their own action? If the player could click through unrelated steps and see the same thing, remove those steps. Preserve surprises and simple play without manufacturing a challenge.
+- **Conversation test.** Could the result reveal something about the author’s thinking that a facilitator could not learn by checking whether the controls worked? Ask about the specific result. Leave room for different answers.
+
+If the activity still feels empty, revisit the child’s original detail. Let a purely narrative moment remain in the reading. For a requested scene, keep its place and flag any unresolved author decision without inventing an ending. Do not add scores, scarcity, a moral or SI to make an activity pass.
 
 ## Keep potential SI opportunities for the facilitator only
 
@@ -54,7 +70,7 @@ Write a clearly separate facilitator section after the scenes. Exclude it from s
 
 ## Return a review in the chat
 
-Lead with the bookshelf or book title. Give the short reading plan, then the playable moments in story order. Use short titles, a player action and visible result for each scene, with an optional conversation cue after play. Explain shared controls once. Identify proposed content once when the distinction is clear. Flag any author-requested alternative separately. Keep implementation instructions for the specification stage.
+Lead with the bookshelf or book title. Give the short reading plan, then the playable moments in story order. Keep approved scene names and identifiers stable. Show Purpose, Action, Consequence, Discovery and Conversation together under each title. Respect the requested review order when it differs from the reading order. Explain shared controls once. Identify proposed content once when the distinction is clear. Flag any author-requested alternative separately. Pass the five elements forward with the scene for Skill 13. Reuse the purpose as the starting point for the testing mission and check it against the working build in Skill 16. Keep implementation instructions for the specification stage. Do not add a separate record, worksheet or testing report.
 
 Check that each child can recognize their own work, that at least one scene depends on a distinctive story detail and that a player can point to something worth talking about. Remove generic tasks that would work unchanged with any story. Check that the author’s odd details and unresolved questions survived. Do not claim the child approved a suggestion or tried an unbuilt scene.
 
@@ -62,4 +78,4 @@ Close the story section with a neutral invitation for the author to show what mu
 
 ## Next step for the educator
 
-When the scenes are ready, use 13 · Technical Specification Writer for the offline prototype. Keep facilitator-only SI notes out of the build. Use 12 if the authors still need to agree on shared features.
+Take the approved scenes to 13 · Technical Specification Writer. Keep SI possibilities with the facilitator. Use 12 if authors need to agree on shared features.

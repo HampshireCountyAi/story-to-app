@@ -51,20 +51,20 @@ If the Helper stalls, skip troubleshooting and [build directly with Skill 14](ht
 
 ## Invent
 
-- [09 · Story-to-App Translation](skills/story-to-app/SKILL.md) — Turn each child’s story into an illustrated book with simple, playable scenes in one interactive anthology.
+- [09 · Story-to-App Translation](skills/story-to-app/SKILL.md) — Turn the child’s story into an illustrated book with playable scenes that give the child a purpose and something to talk about.
 - [10 · Incremental Innovation Worksheet](skills/incremental-innovation/SKILL.md) — Practice improving something by changing one part.
 - [11 · Creative Connections Worksheet](skills/creative-connections/SKILL.md) — Help a child combine two ideas and explain how the result would work.
 - [12 · Team Innovation & Feature Selection](skills/team-innovation/SKILL.md) — Help an individual or team choose what to build while preserving authorship.
 
 ## Build
 
-- [13 · Technical Specification Writer](skills/technical-specification/SKILL.md) — Turn the child’s story and playable scenes into a testable plan for an offline prototype with simple illustrations and controls that work across devices.
-- **[14 · Prototype Builder](skills/prototype-builder/SKILL.md) (recommended)** — Build a playable offline HTML prototype directly from the approved specification in your current chat.
+- [13 · Technical Specification Writer](skills/technical-specification/SKILL.md) — Turn each approved scene into a build plan with a child-friendly testing mission and an observable result.
+- **[14 · Prototype Builder](skills/prototype-builder/SKILL.md) (recommended)** — Build one offline HTML prototype from Skill 13 and verify that a child can try each mission and see the consequences.
 - [15 · AI Challenge Helper](skills/claude-prototype/SKILL.md) (optional beta) — Try a guided build in Claude. ChatGPT support is experimental.
 
 ## Test & Improve
 
-- [16 · Software Testing Worksheet Generator](skills/software-testing/SKILL.md) — Turn an actual app into a personal software testing activity.
+- [16 · Software Testing Worksheet Generator](skills/software-testing/SKILL.md) — Turn a working app into personal testing missions, a conversation and optional changes the child can direct.
 - [17 · Student Feedback & Requirements Clarification](skills/feedback-clarification/SKILL.md) — Understand what a child means before changing the software.
 - [18 · Application Revision & Retesting](skills/revision-retesting/SKILL.md) — Apply a child-approved change and find out whether it helped.
 

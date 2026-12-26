@@ -1,6 +1,6 @@
 ---
 name: technical-specification
-description: "Use for HCAI K–5 Technical Specification Writer (Skill 13). Turn an approved Story-to-App anthology and its interactive experiences into a short child read-back and testable builder instructions for a desktop and mobile chatbot preview, with graphics and controls that carry over to VibePlay. Also use to revise a specification after a child reviews the prototype."
+description: "Use for HCAI K–5 Technical Specification Writer (Skill 13). Turn an approved Story-to-App anthology and its interactive experiences into a short child read-back, playable scenes with preliminary testing missions and testable builder instructions for a desktop and mobile chatbot preview, with graphics and controls that carry over to VibePlay. Also use to revise a specification after a child reviews the prototype."
 ---
 
 # Technical Specification Writer
@@ -12,6 +12,14 @@ Write a specification a builder can use in the current chat or take to a support
 - Use the stories, sketches, Hero’s Journey answers, corrections, reviewed discoveries, translated experiences, prior specification and playtest decisions already supplied. Ask only about missing information that changes the build. Never require a project record, new chat or complete set of worksheets. Work with the facilitator and use fictional or de-identified details.
 - Preserve every accepted experience and its connection to a specific story moment. In a revision carry forward unaffected behavior, scene order, names and identifiers. Keep the author’s words, unexpected details, causes, consequences and unfinished endings. Label condensed reading copy or proposed mechanics. Never present an inferred line, dialogue, reaction, quantity or solution as the child’s.
 - Distinguish confirmed requirements, reversible implementation defaults and decisions left to the author. Supply a simple workable default for a technical gap. Leave creative questions open. Keep children’s play choices separate from permanent edits to their work.
+
+## Start with the mission
+
+Carry the five elements of each approved Skill 09 experience into its specification under the same title and identifier. Treat the purpose as the preliminary testing mission for Skill 16. Reuse the wording when it works. If the source is an older design, recover the purpose from the author’s story before specifying controls. Keep the mission and the first action distinct.
+
+Before designing screens, ask whether a facilitator could give the child one short sentence about the character’s wish, problem, surprise or curiosity and then let the child decide how to try it. Omit control names, solution steps, spoilers and adult learning objectives. Curiosity, a joke or a scripted mishap can be enough. Do not demand a puzzle, a winning strategy or a different ending.
+
+If the only possible mission is to operate the interface, revisit the story moment. Remove busywork and restore a meaningful action and consequence. If a creative decision is still missing, preserve the scene’s place and identify the specific question for the author. Never silently discard an approved scene or invent a goal to make a worksheet possible.
 
 ## Specify the first build
 
@@ -35,14 +43,27 @@ Deliver one self-contained HTML file as the build target. Embed CSS, JavaScript,
 
 ## Write each playable moment
 
-1. Identify the passage, role, starting objects and first action. Give a child one short instruction that works on one reading.
-2. Specify allowed actions, what changes visibly and in memory, what happens on an unavailable move and when the player can move on. Give the child an action with the story’s actual consequence. Keep pretend outcomes separate from real advice.
-3. Carry relevant objects and choices forward. For a second viewpoint preserve the same circumstances and change only what that person can see or do. For a direct jump with missing history supply separate sample data. Define return, replay, reset, cancellation and storage fallback. Avoid accidental overwrites, duplicate awards or dead ends.
-4. Include an observable ordinary test, an edge case and a check for something that must stay unchanged. Test the connections between activities. If useful, give a separate optional question for after play about a specific story detail. Never require an answer.
+Give the source passage, player role and starting objects. Keep the following elements together in each scene. Write shared technical rules once.
+
+1. **Purpose / preliminary testing mission.** Give the single child-facing sentence. Use it as the opening cue where useful. Give no walkthrough before the child tries. Keep operating help available separately.
+2. **Action.** Name the first meaningful move and what the player can choose, investigate, make or experience. Specify what can be done next. Allow another approach when it matters. Remove extra actions whose only job is to advance the screen.
+3. **Consequence.** Specify how the action produces the story result, what changes visibly and in memory, what persists for inspection, how an unavailable move behaves and how to finish or continue. Make it possible to notice the outcome, even if it is unexpected or incomplete. Preserve the author’s ending. Keep fictional outcomes separate from real advice.
+4. **Discovery.** Identify something the player might notice in the result and the concrete evidence that makes it noticeable. Do not presume the child reached a conclusion.
+5. **Conversation.** Keep one optional, specific question a facilitator can ask the author after play while looking at the result. Make room for the child to explain, disagree, laugh or show what they meant. Avoid ambiguous references, answers embedded in questions and suggestions for improvements.
+
+Keep Discovery and Conversation as facilitator context in the specification. Do not turn them into app content, a required answer, a lesson or a separate form. Preserve a child’s preference for the original behavior.
+
+Define what travels between scenes. For a second viewpoint keep the same circumstances and objects. Change only what the person can see or do. For a direct jump with missing history supply an isolated, labeled example. Specify return, replay, reset, cancellation and storage fallback. Avoid accidental overwrites, duplication, dead ends and changes to the original story.
+
+### Check the mission before handing off
+
+- Mentally play each scene from the stated starting point with only the mission. Check that the first move is discoverable, the child’s action causes or uncovers something specific, and the result gives the author something worth talking about. A reveal can be fixed if the investigation matters. Remove steps that could be skipped without losing any part of the experience.
+- Give a concrete builder check for each mission using a starting condition, an action and an observable result. Where a choice matters, vary it and name the difference. Include an edge case and something that must remain unchanged. Check connections between scenes with real progress and example data. Test whether a player can pursue the purpose, including through a partial result or story setback. Do not grade the player’s decisions or demand the preferred outcome.
+- Resolve a mismatch between the mission and the proposed behavior before calling a scene build-ready. Keep technical checks separate from the child’s task. Have Skill 14 verify the mission in the running prototype. Have Skill 16 check the preliminary mission against the actual build before creating an individualized exercise. Flag gaps instead of writing around missing behavior. Do not generate a testing worksheet or a separate handoff record at this stage.
 
 ## Return and check
 
-Lead with a short child-friendly read-back. Then give self-contained builder instructions in the chat. State shared behavior once. Include the reading plan, scene specifications, save rules and acceptance checks. Walk through every route with mouse alone, keyboard alone and touch alone. Check the art at handheld size, in narrow and wide previews and with larger text. Specify an offline check and separate host/device checks. Clearly distinguish planned tests from observed results.
+Lead with a short child-friendly read-back. Then give self-contained builder instructions in the chat. State shared behavior once. Include the reading plan, scene specifications, save rules and acceptance checks. Specify how to test every route with mouse alone, keyboard alone and touch alone. Require a check of the art at handheld size, in narrow and wide previews and with larger text. Specify an offline check and separate host/device checks. Clearly distinguish planned tests from observed results.
 
 Reserve new aesthetics, game rules and SI for child-led review. A child may keep the original. In a later approved revision, specify only the changes requested. For an approved live SI job, define minimal input, context, return format, validation, human review, privacy, failure response and playable offline fallback. Never infer a request for conversation. Keep unapproved ideas out of builder instructions. Retest the child’s requested outcome and preserved behaviors.
 
@@ -50,4 +71,4 @@ Hand off only the approved specification and necessary assets. Recommend 14 · P
 
 ## Next step for the educator
 
-The recommended next step is 14 · Prototype Builder. Take the working app to 16 for testing. Skill 15 is optional.
+Use 14 · Prototype Builder to build and check the missions. Use the working prototype with 16 · Software Testing Worksheet Generator. Skill 15 is optional.
