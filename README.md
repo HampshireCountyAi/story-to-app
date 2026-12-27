@@ -70,7 +70,7 @@ If the Helper stalls, skip troubleshooting and [build directly with Skill 14](ht
 
 ## Teach
 
-- [19 · Personalized Worksheet Generator](skills/personalized-worksheet/SKILL.md) — Create one focused worksheet for a specific child and learning goal.
+- [19 · Personalized Worksheet Generator](skills/personalized-worksheet/SKILL.md) — Teach one idea from a child's project through a playful worksheet or a short activity packet.
 - [20 · Personalized Learning Intervention](skills/learning-intervention/SKILL.md) — Find a new way to teach a concept when a child is stuck.
 
 ## Share
