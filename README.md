@@ -66,7 +66,7 @@ If the Helper stalls, skip troubleshooting and [build directly with Skill 14](ht
 
 - [16 · Software Testing Worksheet Generator](skills/software-testing/SKILL.md) — Turn a working app into personal testing missions, a conversation and optional changes the child can direct.
 - [17 · Student Feedback & Requirements Clarification](skills/feedback-clarification/SKILL.md) — Help children turn playtest feedback into their own step-by-step instructions for changing the app.
-- [18 · Application Revision & Retesting](skills/revision-retesting/SKILL.md) — Apply a child-approved change and find out whether it helped.
+- [18 · Application Revision & Retesting](skills/revision-retesting/SKILL.md) — Apply approved changes and help children revisit their design decisions in up to three short missions about how their choices affect others.
 
 ## Teach
 
