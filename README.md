@@ -1,6 +1,6 @@
 # HCAI Story-to-App
 
-**24 editable skills for K–5 educators and mentors**
+**23 editable skills for K–5 educators and mentors**
 
 Hampshire County AI
 
@@ -77,8 +77,9 @@ Skill 19 includes the learning interventions formerly in Skill 20. The teaching 
 
 ## Share
 
-- [21 · Standalone Application Conversion](skills/standalone-conversion/SKILL.md) — Adapt a supervised prototype for independent use.
-- [22 · VibePlay Port](skills/vibeplay-port/SKILL.md) — Port an approved app to VibePlay for browser and handheld play.
+Skill 21 includes the VibePlay port formerly in Skill 22. Start with the approved prototype and choose one destination. A VibePlay game can go straight to browser and handheld editions in one project.
+
+- [21 · Standalone Application & VibePlay Conversion](skills/standalone-conversion/SKILL.md) — Prepare a child’s approved prototype for offline play as standalone HTML or as a VibePlay game for browser and handheld.
 - [23 · Community Testing & Feedback](skills/community-testing/SKILL.md) — Plan a small, supervised trial with people who might use the invention.
 - [24 · Publishing & Distribution](skills/publishing-distribution/SKILL.md) — Prepare a reviewed product for its intended audience.
 - [25 · Documentation & Milestones](skills/documentation-milestones/SKILL.md) — Prepare a truthful account of how the invention grew.
