@@ -80,6 +80,6 @@ Skill 19 includes the learning interventions formerly in Skill 20. The teaching 
 Skill 21 includes the VibePlay port formerly in Skill 22. Start with the approved prototype and choose one destination. A VibePlay game can go straight to browser and handheld editions in one project.
 
 - [21 · Standalone Application & VibePlay Conversion](skills/standalone-conversion/SKILL.md) — Prepare a child’s approved prototype for offline play as standalone HTML or as a VibePlay game for browser and handheld.
-- [23 · Community Testing & Feedback](skills/community-testing/SKILL.md) — Plan a small, supervised trial with people who might use the invention.
+- [23 · Player Feedback Log & Review](skills/community-testing/SKILL.md) — Collect informal player feedback on a phone or paper. Later, let the child decide what to keep, think about or change.
 - [24 · Publishing & Distribution](skills/publishing-distribution/SKILL.md) — Prepare a reviewed product for its intended audience.
 - [25 · Documentation & Milestones](skills/documentation-milestones/SKILL.md) — Prepare a truthful account of how the invention grew.

@@ -58,8 +58,8 @@ Use the same game logic for the web player and handheld. When supported, build t
 3. Check each relevant environment separately. Report browser input methods, simulator and physical handheld results separately. Mark each check passed, failed or untested. A browser run cannot establish a hardware result. Repair conversion errors and retest. Keep new design decisions with the child.
 4. Return the private playable file or files, simple launch instructions, controls, a short before-and-after explanation for changed features and the actual test results. Distinguish saved, programmed and live behavior. If blocked, provide completed work, the precise missing requirement and the remaining steps. Never claim an unbuilt or untested edition works.
 
-Offer the child a brief look at any meaningful change. Ask whether the result still does what they intended. Use Skill 16 if the child needs a guided review. Once the child and facilitator are ready, use Skill 23 for a small community trial. Leave release decisions to Skill 24.
+Offer the child a brief look at any meaningful change. Ask whether the result still does what they intended. Use Skill 16 if the child needs a guided review. Use Skill 23 to capture player feedback during sharing and review it with the child later. Leave release decisions to Skill 24.
 
 ## Next step for the educator
 
-Use 23 · Community Testing & Feedback for a small supervised trial. Use 16 for a guided review with the child and 24 for publishing and distribution.
+Use 23 · Player Feedback Log & Review when people try the game. Use 16 for a guided review with the child and 24 for publishing and distribution.
