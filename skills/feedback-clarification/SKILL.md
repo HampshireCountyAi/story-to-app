@@ -27,7 +27,7 @@ Choose the most useful technical idea behind the observed behavior. Start with w
 
 - For an early learner, use a short explanation, a familiar object or a single action in the app. Introduce the real term alongside the example.
 - For a ready learner, trace information across the interface and processing steps. Let them test a boundary or vary one input and compare results. Use actual front end and back end distinctions when applicable. Treat grade as a starting clue.
-- With more time, use experiments or a different explanation from Skill 20 and return to the decision. With little time, teach the useful part now and leave deeper questions for later. Keep time for the child's paper record and complete breakdown. Accept a narrower solution that meets the child's goal. Never require the child to justify features wanted only by adults.
+- With more time, use experiments or a different explanation from Skill 19 and return to the decision. With little time, teach the useful part now and leave deeper questions for later. Keep time for the child's paper record and complete breakdown. Accept a narrower solution that meets the child's goal. Never require the child to justify features wanted only by adults.
 
 ## 3. Explore ways to get the result
 
@@ -65,4 +65,4 @@ If a technical constraint conflicts with a requested result, explain the conflic
 
 ## Next step for the educator
 
-Use 18 · Application Revision & Retesting once the author confirms the steps. If a learner needs a different explanation, use 20 and return to the decision.
+Use 18 · Application Revision & Retesting once the author confirms the steps. If a learner needs a different explanation, use 19 and return to the decision.

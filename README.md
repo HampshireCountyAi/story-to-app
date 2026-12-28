@@ -1,6 +1,7 @@
 # HCAI Story-to-App
 
-**25 editable skills for K–5 educators and mentors**  
+**24 editable skills for K–5 educators and mentors**
+
 Hampshire County AI
 
 A child tells a story. The adult uses one of these instructions in an AI chat to make a reading, a worksheet, a prototype or a test. The child's work guides what happens next.
@@ -70,8 +71,9 @@ If the Helper stalls, skip troubleshooting and [build directly with Skill 14](ht
 
 ## Teach
 
-- [19 · Personalized Worksheet Generator](skills/personalized-worksheet/SKILL.md) — Teach one idea from a child's project through a playful worksheet or a short activity packet.
-- [20 · Personalized Learning Intervention](skills/learning-intervention/SKILL.md) — Find a new way to teach a concept when a child is stuck.
+- [19 · Personalized Learning Experience Generator](skills/personalized-worksheet/SKILL.md) — Teach one idea from a child’s project with worksheets first, short videos second and interactive teaching apps third.
+
+Skill 19 includes the learning interventions formerly in Skill 20. The teaching sequence applies only to teaching materials. Children continue to design and test their own games as before.
 
 ## Share
 

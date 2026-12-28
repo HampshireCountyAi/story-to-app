@@ -43,4 +43,4 @@ For a build, return the revised playable copy, access to the original where avai
 
 ## Next step for the educator
 
-Stop when the child has considered the outcome. For a new change, return to 17 · Student Feedback & Requirements Clarification. Use 19 · Personalized Worksheet Generator only if a specific learning goal needs practice.
+Stop when the child has considered the outcome. For a new change, return to 17 · Student Feedback & Requirements Clarification. Use 19 · Personalized Learning Experience Generator only if a specific learning goal needs practice.
