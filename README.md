@@ -82,4 +82,4 @@ Skill 21 includes the VibePlay port formerly in Skill 22. Start with the approve
 - [21 · Standalone Application & VibePlay Conversion](skills/standalone-conversion/SKILL.md) — Prepare a child’s approved prototype for offline play as standalone HTML or as a VibePlay game for browser and handheld.
 - [23 · Player Feedback Log & Review](skills/community-testing/SKILL.md) — Collect informal player feedback on a phone or paper. Later, let the child decide what to keep, think about or change.
 - [24 · VibePlay Publishing & Distribution](skills/publishing-distribution/SKILL.md) — Preview a VibePlay Market listing, publish an approved game and verify what families can play. Includes an optional [read-only release checker](skills/publishing-distribution/scripts/check_release.py).
-- [25 · Documentation & Milestones](skills/documentation-milestones/SKILL.md) — Prepare a truthful account of how the invention grew.
+- [25 · Submission Strategy & Development](skills/documentation-milestones/SKILL.md) — Compare three submission strategies, choose one and get a complete narrative with a mock assessment against the actual rubric.

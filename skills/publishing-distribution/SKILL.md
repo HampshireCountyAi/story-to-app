@@ -83,4 +83,4 @@ Use Skill 23 to collect feedback once people play. Pass verified results to Skil
 
 ## Next step for the educator
 
-Use 23 · Player Feedback Log & Review when people play. Use 25 · Documentation & Milestones to document the release.
+Use 23 · Player Feedback Log & Review when people play. Use 25 · Submission Strategy & Development to prepare an entry with the verified release details.
